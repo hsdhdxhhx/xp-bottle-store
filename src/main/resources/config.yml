@@ -1,0 +1,11 @@
+# Minimum XP points required to create a bottle.
+min-xp: 10
+
+# Maximum XP points allowed per bottle.
+max-xp: 100000
+
+# Percentage of XP deducted as tax when creating a bottle (0.0 to 99.0).
+tax-percent: 0.0
+
+# Whether players must have an empty glass bottle in their inventory to store XP.
+require-empty-bottle: false

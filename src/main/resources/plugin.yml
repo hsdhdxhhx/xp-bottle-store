@@ -1,0 +1,20 @@
+name: XPBottleStore
+version: '${version}'
+main: io.github.hsdhdxhhx.xpbottle.XPBottleStorePlugin
+api-version: '1.21'
+description: Store and redeem player experience points in custom experience bottles.
+author: hsdhdxhhx
+
+commands:
+  xpbottle:
+    description: Store experience points into a bottle or reload the plugin configuration.
+    usage: /xpbottle <amount|all|reload>
+    aliases: [xpb, bottle]
+
+permissions:
+  xpbottlestore.use:
+    description: Allows storing experience points into XP bottles.
+    default: true
+  xpbottlestore.admin:
+    description: Allows reloading XPBottleStore configuration.
+    default: op
